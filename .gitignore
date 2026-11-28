@@ -1,0 +1,26 @@
+# Variables de entorno y contraseñas
+.env
+*.env
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos temporales del bot
+*_img.jpg
+*_doc.pdf
+*_qr.png
+*_video.*
+*.mp4
+*.webm
+*.m4a
+
+# Configuración de editores
+.vscode/
+.idea/

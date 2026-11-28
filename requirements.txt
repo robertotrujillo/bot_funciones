@@ -1,0 +1,7 @@
+pyTelegramBotAPI
+python-dotenv
+Pillow
+pyqrcode
+pypng
+yt-dlp
+requests
